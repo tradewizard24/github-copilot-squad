@@ -24,10 +24,12 @@ When using one agent for everything, prompts often mix planning, coding, and rev
 
 ## Repository contents
 
-- `Capybara.agent.md` — orchestration/router profile
-- `Otter.agent.md` — coding/implementation profile
-- `Owl.agent.md` — review/QA profile
-- `Squirrel.agent.md` — general help profile
+- `.github/agents/Capybara.agent.md` — orchestration/router profile
+- `.github/agents/Otter.agent.md` — coding/implementation profile
+- `.github/agents/Owl.agent.md` — review/QA profile
+- `.github/agents/Squirrel.agent.md` — general help profile
+
+Otter and Owl are configured as user-selectable agents, so they can be used directly instead of only through Capybara. Squirrel is also user-selectable; Capybara remains the default router.
 
 ## Quick start
 
@@ -39,7 +41,7 @@ When using one agent for everything, prompts often mix planning, coding, and rev
 Store the agent profiles in:
 - `.github/agents/*.agent.md`
 
-This makes them available for that repository/workspace.
+This repository already uses that layout. Open or reload it in VS Code, then look for the agents in the Copilot Chat custom-agents/agents dropdown. If they do not appear immediately, use the Copilot custom-agent configuration/refresh command or reload the VS Code window.
 
 ### Option B — User-level agents
 Create/store agent profiles in your user data custom agents location from **Configure Custom Agents...** button in VS Code.
